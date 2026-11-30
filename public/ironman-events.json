@@ -1,127 +1,7 @@
 {
   "source": "https://www.ironman.com/races",
-  "checkedAt": "2026-11-29T18:38:45.222Z",
+  "checkedAt": "2026-11-30T23:17:04.649Z",
   "events": [
-    {
-      "slug": "ironman-70-3-cartagena",
-      "city": "Cartagena",
-      "country": "Colombia",
-      "code": "CO",
-      "region": "Americas",
-      "name": "IRONMAN 70.3 Cartagena",
-      "date": "2026-11-29",
-      "registration": "Race Weekend",
-      "status": "Verify",
-      "terrain": "Swim · bike · run",
-      "tier": "Iconic",
-      "link": "https://www.ironman.com/races/im703-cartagena",
-      "lat": 10.4,
-      "lon": -75.5,
-      "distances": [
-        "1.9 km swim",
-        "90 km bike",
-        "21.1 km run"
-      ],
-      "types": [
-        "IRONMAN 70.3"
-      ],
-      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
-      "ticketCost": "See official IRONMAN registration pricing",
-      "transferPolicy": "Verify",
-      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
-      "sourceUrl": "https://www.ironman.com/races/im703-cartagena",
-      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-09/Cartagena%20Race%20Card.jpg?h=d1cb525d&itok=Xad1l8FS"
-    },
-    {
-      "slug": "ironman-70-3-sergipe",
-      "city": "Aracaju",
-      "country": "Brazil",
-      "code": "BR",
-      "region": "Americas",
-      "name": "IRONMAN 70.3 Sergipe",
-      "date": "2026-11-29",
-      "registration": "Race Weekend",
-      "status": "Verify",
-      "terrain": "Swim · bike · run",
-      "tier": "Iconic",
-      "link": "https://www.ironman.com/races/im703-sergipe",
-      "lat": -10.90935,
-      "lon": -37.07477,
-      "distances": [
-        "1.9 km swim",
-        "90 km bike",
-        "21.1 km run"
-      ],
-      "types": [
-        "IRONMAN 70.3"
-      ],
-      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
-      "ticketCost": "See official IRONMAN registration pricing",
-      "transferPolicy": "Verify",
-      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
-      "sourceUrl": "https://www.ironman.com/races/im703-sergipe",
-      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-10/70.3%20Aracaju%20Sliders%20Everwhere%20a%20Sign.jpg?h=b0c51a6c&itok=bQDFIapl"
-    },
-    {
-      "slug": "ironman-70-3-valdivia",
-      "city": "Valdivia",
-      "country": "Chile",
-      "code": "CL",
-      "region": "Americas",
-      "name": "IRONMAN 70.3 Valdivia",
-      "date": "2026-11-29",
-      "registration": "Race Weekend",
-      "status": "Verify",
-      "terrain": "Swim · bike · run",
-      "tier": "Iconic",
-      "link": "https://www.ironman.com/races/im703-valdivia",
-      "lat": -39.81422,
-      "lon": -73.24589,
-      "distances": [
-        "1.9 km swim",
-        "90 km bike",
-        "21.1 km run"
-      ],
-      "types": [
-        "IRONMAN 70.3"
-      ],
-      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
-      "ticketCost": "See official IRONMAN registration pricing",
-      "transferPolicy": "Verify",
-      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
-      "sourceUrl": "https://www.ironman.com/races/im703-valdivia",
-      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-09/Race%20Card%2070.3%20Valdivia.jpg?h=4eae4da8&itok=FG1CskgF"
-    },
-    {
-      "slug": "ironman-valdivia",
-      "city": "Valdivia",
-      "country": "Chile",
-      "code": "CL",
-      "region": "Americas",
-      "name": "IRONMAN Valdivia",
-      "date": "2026-11-29",
-      "registration": "Race Weekend",
-      "status": "Verify",
-      "terrain": "Swim · bike · run",
-      "tier": "Iconic",
-      "link": "https://www.ironman.com/races/im-valdivia",
-      "lat": -39.82539,
-      "lon": -73.23152,
-      "distances": [
-        "3.8 km swim",
-        "180 km bike",
-        "42.2 km run"
-      ],
-      "types": [
-        "IRONMAN"
-      ],
-      "route": "Official full-distance triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
-      "ticketCost": "See official IRONMAN registration pricing",
-      "transferPolicy": "Verify",
-      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
-      "sourceUrl": "https://www.ironman.com/races/im-valdivia",
-      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2025-01/imvaldivia_gallery%20home_image1.JPG?h=a141e9ea&itok=6fXslTwL"
-    },
     {
       "slug": "ironman-oman",
       "city": "Muscat",
@@ -130,8 +10,8 @@
       "region": "Asia",
       "name": "IRONMAN Oman",
       "date": "2026-12-05",
-      "registration": "Registration Now Open",
-      "status": "Open",
+      "registration": "Registration Closed",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im-oman",
@@ -820,7 +700,7 @@
       "region": "Oceania",
       "name": "IRONMAN 70.3 Geelong",
       "date": "2027-03-21",
-      "registration": "General Registration Sold Out",
+      "registration": "Registration Sold Out",
       "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
@@ -3970,8 +3850,8 @@
       "region": "Europe",
       "name": "IRONMAN 70.3 Emilia Romagna",
       "date": "2027-09-19",
-      "registration": "Flex90 Eligible",
-      "status": "Verify",
+      "registration": "Registration Sold Out",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-emilia-romagna",
@@ -4561,6 +4441,126 @@
       "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
       "sourceUrl": "https://www.ironman.com/races/im703-greece",
       "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2025-03/1.jpg?h=d1cb525d&itok=cnA9tM9q"
+    },
+    {
+      "slug": "ironman-70-3-malaga",
+      "city": "Malaga",
+      "country": "Spain",
+      "code": "ES",
+      "region": "Europe",
+      "name": "IRONMAN 70.3 Málaga",
+      "date": "2027-10-31",
+      "registration": "Registration Sold Out",
+      "status": "Closed",
+      "terrain": "Swim · bike · run",
+      "tier": "Iconic",
+      "link": "https://www.ironman.com/races/im703-malaga",
+      "lat": 36.71828,
+      "lon": -4.49047,
+      "distances": [
+        "1.9 km swim",
+        "90 km bike",
+        "21.1 km run"
+      ],
+      "types": [
+        "IRONMAN 70.3"
+      ],
+      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
+      "ticketCost": "See official IRONMAN registration pricing",
+      "transferPolicy": "Verify",
+      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
+      "sourceUrl": "https://www.ironman.com/races/im703-malaga",
+      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2025-11/IM_70.3_Malaga_Race_Card_Sea.jpg?h=c808648e&itok=PTd6bmlf"
+    },
+    {
+      "slug": "ironman-florida",
+      "city": "Panama City Beach",
+      "country": "United States",
+      "code": "US",
+      "region": "Americas",
+      "name": "IRONMAN Florida",
+      "date": "2027-11-06",
+      "registration": "Registration Opening Soon",
+      "status": "Verify",
+      "terrain": "Swim · bike · run",
+      "tier": "Iconic",
+      "link": "https://www.ironman.com/races/im-florida",
+      "lat": 30.2165,
+      "lon": -85.87942,
+      "distances": [
+        "3.8 km swim",
+        "180 km bike",
+        "42.2 km run"
+      ],
+      "types": [
+        "IRONMAN"
+      ],
+      "route": "Official full-distance triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
+      "ticketCost": "See official IRONMAN registration pricing",
+      "transferPolicy": "Verify",
+      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
+      "sourceUrl": "https://www.ironman.com/races/im-florida",
+      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-09/Event%20Card%20IM%20Florida.jpg?h=5ccda50a&itok=VThpZCLL"
+    },
+    {
+      "slug": "ironman-70-3-melbourne",
+      "city": "St. Kilda",
+      "country": "Australia",
+      "code": "AU",
+      "region": "Oceania",
+      "name": "IRONMAN 70.3 Melbourne",
+      "date": "2027-11-07",
+      "registration": "Flex90 Eligible",
+      "status": "Verify",
+      "terrain": "Swim · bike · run",
+      "tier": "Iconic",
+      "link": "https://www.ironman.com/races/im703-melbourne",
+      "lat": -37.86594,
+      "lon": 144.97897,
+      "distances": [
+        "1.9 km swim",
+        "90 km bike",
+        "21.1 km run"
+      ],
+      "types": [
+        "IRONMAN 70.3"
+      ],
+      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
+      "ticketCost": "See official IRONMAN registration pricing",
+      "transferPolicy": "Verify",
+      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
+      "sourceUrl": "https://www.ironman.com/races/im703-melbourne",
+      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-10/im703melbourne_eventcard_image1.jpg?h=c74750f6&itok=CxASReQv"
+    },
+    {
+      "slug": "ironman-malaysia",
+      "city": "Langkawi",
+      "country": "Malaysia",
+      "code": "MY",
+      "region": "Asia",
+      "name": "IRONMAN Malaysia",
+      "date": "2027-11-13",
+      "registration": "Registration Now Open",
+      "status": "Open",
+      "terrain": "Swim · bike · run",
+      "tier": "Iconic",
+      "link": "https://www.ironman.com/races/im-malaysia",
+      "lat": 6.35,
+      "lon": 99.8,
+      "distances": [
+        "3.8 km swim",
+        "180 km bike",
+        "42.2 km run"
+      ],
+      "types": [
+        "IRONMAN"
+      ],
+      "route": "Official full-distance triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
+      "ticketCost": "See official IRONMAN registration pricing",
+      "transferPolicy": "Verify",
+      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
+      "sourceUrl": "https://www.ironman.com/races/im-malaysia",
+      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-10/card_IM_MALAYSIA_1_swim.jpg?h=c74750f6&itok=J552CU4C"
     },
     {
       "slug": "ironman-70-3-world-championship",
