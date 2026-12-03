@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T07:52:06.855Z",
+  "checkedAt": "2026-12-03T12:30:40.779Z",
   "sourceCount": 83,
-  "reachableCount": 74,
+  "reachableCount": 75,
   "unavailable": [
     {
       "url": "https://www.nyrr.org/tcsnycmarathon",
@@ -11,12 +11,6 @@
     },
     {
       "url": "https://www.schneiderelectricparismarathon.com/en",
-      "status": 0,
-      "reachable": false,
-      "error": "fetch failed"
-    },
-    {
-      "url": "https://www.nnmarathonrotterdam.org/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"
