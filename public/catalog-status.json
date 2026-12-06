@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T18:44:50.610Z",
+  "checkedAt": "2026-12-06T18:40:20.742Z",
   "sourceCount": 83,
   "reachableCount": 74,
   "unavailable": [
@@ -17,8 +17,9 @@
     },
     {
       "url": "https://www.nnmarathonrotterdam.org/",
-      "status": 502,
-      "reachable": false
+      "status": 0,
+      "reachable": false,
+      "error": "fetch failed"
     },
     {
       "url": "https://www.casablanca-marathon.com/",
