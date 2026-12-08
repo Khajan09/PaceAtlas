@@ -1,6 +1,6 @@
 {
   "source": "https://www.ironman.com/races",
-  "checkedAt": "2026-12-07T23:43:46.582Z",
+  "checkedAt": "2026-12-08T21:53:39.173Z",
   "events": [
     {
       "slug": "ironman-70-3-bahrain",
@@ -10,8 +10,8 @@
       "region": "Asia",
       "name": "IRONMAN 70.3 Bahrain",
       "date": "2026-12-11",
-      "registration": "Registration Now Open",
-      "status": "Open",
+      "registration": "Closed",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-bahrain",
@@ -2071,6 +2071,36 @@
       "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
       "sourceUrl": "https://www.ironman.com/races/im703-mont-tremblant",
       "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-11/MT0003.jpg?h=e3a3c936&itok=xHwwwj85"
+    },
+    {
+      "slug": "ironman-70-3-ohrid-north-macedonia",
+      "city": "Ohrid",
+      "country": "North Macedonia",
+      "code": "MK",
+      "region": "Americas",
+      "name": "IRONMAN 70.3 Ohrid, North Macedonia",
+      "date": "2027-06-20",
+      "registration": "Registration Opening Soon",
+      "status": "Verify",
+      "terrain": "Swim · bike · run",
+      "tier": "Iconic",
+      "link": "https://www.ironman.com/races/im703-ohrid",
+      "lat": 41.11196,
+      "lon": 20.79955,
+      "distances": [
+        "1.9 km swim",
+        "90 km bike",
+        "21.1 km run"
+      ],
+      "types": [
+        "IRONMAN 70.3"
+      ],
+      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
+      "ticketCost": "See official IRONMAN registration pricing",
+      "transferPolicy": "Verify",
+      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
+      "sourceUrl": "https://www.ironman.com/races/im703-ohrid",
+      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2026-11/IM_703_Ohrid_Landcaspe_Race_Card.jpg?h=827069f2&itok=t80-WQi4"
     },
     {
       "slug": "ironman-70-3-westfriesland",
@@ -4471,36 +4501,6 @@
       "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
       "sourceUrl": "https://www.ironman.com/races/im703-waco",
       "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-09/Card_IM70.3_Waco.jpg?h=ddb57126&itok=qb4EoIzi"
-    },
-    {
-      "slug": "ironman-malaysia",
-      "city": "Langkawi",
-      "country": "Malaysia",
-      "code": "MY",
-      "region": "Asia",
-      "name": "IRONMAN Malaysia",
-      "date": "2027-11-20",
-      "registration": "Registration Now Open",
-      "status": "Open",
-      "terrain": "Swim · bike · run",
-      "tier": "Iconic",
-      "link": "https://www.ironman.com/races/im-malaysia",
-      "lat": 6.35,
-      "lon": 99.8,
-      "distances": [
-        "3.8 km swim",
-        "180 km bike",
-        "42.2 km run"
-      ],
-      "types": [
-        "IRONMAN"
-      ],
-      "route": "Official full-distance triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
-      "ticketCost": "See official IRONMAN registration pricing",
-      "transferPolicy": "Verify",
-      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
-      "sourceUrl": "https://www.ironman.com/races/im-malaysia",
-      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-10/card_IM_MALAYSIA_1_swim.jpg?h=c74750f6&itok=J552CU4C"
     },
     {
       "slug": "ironman-70-3-world-championship",
