@@ -1,6 +1,6 @@
 {
   "source": "https://www.ironman.com/races",
-  "checkedAt": "2026-12-08T21:53:39.173Z",
+  "checkedAt": "2026-12-09T13:03:29.044Z",
   "events": [
     {
       "slug": "ironman-70-3-bahrain",
@@ -10,8 +10,8 @@
       "region": "Asia",
       "name": "IRONMAN 70.3 Bahrain",
       "date": "2026-12-11",
-      "registration": "Closed",
-      "status": "Closed",
+      "registration": "Race Weekend",
+      "status": "Verify",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-bahrain",
@@ -2077,7 +2077,7 @@
       "city": "Ohrid",
       "country": "North Macedonia",
       "code": "MK",
-      "region": "Americas",
+      "region": "Europe",
       "name": "IRONMAN 70.3 Ohrid, North Macedonia",
       "date": "2027-06-20",
       "registration": "Registration Opening Soon",
@@ -3130,7 +3130,7 @@
       "region": "Europe",
       "name": "IRONMAN Kalmar-Sweden",
       "date": "2027-08-21",
-      "registration": "General Registration Sold Out",
+      "registration": "Registration Sold Out",
       "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
