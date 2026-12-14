@@ -98,6 +98,13 @@ for(const {cards} of pages){
  }
 }
 
+const officialDateOverrides=new Map([
+ ['https://www.ironman.com/races/im703-kenting','2027-10-31']
+]);
+for(const event of events){
+ const officialDate=officialDateOverrides.get(event.link);
+ if(officialDate)event.date=officialDate;
+}
 const unique=[...new Map(events.map(event=>[event.link,event])).values()].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999')||a.name.localeCompare(b.name));
 await writeFile(new URL('../public/ironman-events.json',import.meta.url),`${JSON.stringify({source:`${base}/races`,checkedAt:new Date().toISOString(),events:unique},null,2)}\n`);
 console.log(`Saved ${unique.length} official IRONMAN events (${unique.filter(event=>event.types[0]==='IRONMAN 70.3').length} IRONMAN 70.3, ${unique.filter(event=>event.types[0]==='IRONMAN').length} IRONMAN).`);
