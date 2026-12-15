@@ -1,97 +1,7 @@
 {
   "source": "https://www.ironman.com/races",
-  "checkedAt": "2026-12-14T01:44:33.457Z",
+  "checkedAt": "2026-12-15T07:32:03.527Z",
   "events": [
-    {
-      "slug": "ironman-70-3-kenting",
-      "city": "Kenting",
-      "country": "Chinese Taipei",
-      "code": "TW",
-      "region": "Asia",
-      "name": "IRONMAN 70.3 Kenting",
-      "date": "2027-10-31",
-      "registration": "Registration Opening Soon",
-      "status": "Verify",
-      "terrain": "Swim · bike · run",
-      "tier": "Iconic",
-      "link": "https://www.ironman.com/races/im703-kenting",
-      "lat": 21.9857,
-      "lon": 120.8132,
-      "distances": [
-        "1.9 km swim",
-        "90 km bike",
-        "21.1 km run"
-      ],
-      "types": [
-        "IRONMAN 70.3"
-      ],
-      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
-      "ticketCost": "See official IRONMAN registration pricing",
-      "transferPolicy": "Verify",
-      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
-      "sourceUrl": "https://www.ironman.com/races/im703-kenting",
-      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-10/IM70.3%20Kenting_eventcard_bike.jpg?h=c6980913&itok=uZ0uG_lX"
-    },
-    {
-      "slug": "ironman-70-3-bahrain",
-      "city": "Manama",
-      "country": "Bahrain",
-      "code": "BH",
-      "region": "Asia",
-      "name": "IRONMAN 70.3 Bahrain",
-      "date": "2026-12-11",
-      "registration": "Race Weekend",
-      "status": "Verify",
-      "terrain": "Swim · bike · run",
-      "tier": "Iconic",
-      "link": "https://www.ironman.com/races/im703-bahrain",
-      "lat": 26.2167,
-      "lon": 50.5833,
-      "distances": [
-        "1.9 km swim",
-        "90 km bike",
-        "21.1 km run"
-      ],
-      "types": [
-        "IRONMAN 70.3"
-      ],
-      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
-      "ticketCost": "See official IRONMAN registration pricing",
-      "transferPolicy": "Verify",
-      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
-      "sourceUrl": "https://www.ironman.com/races/im703-bahrain",
-      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-11/IM-70.3-Bahrain-Event-Card.jpg?h=d1cb525d&itok=yWKvBquE"
-    },
-    {
-      "slug": "ironman-70-3-florida",
-      "city": "Haines City",
-      "country": "United States",
-      "code": "US",
-      "region": "Americas",
-      "name": "IRONMAN 70.3 Florida",
-      "date": "2026-12-13",
-      "registration": "Race Weekend",
-      "status": "Verify",
-      "terrain": "Swim · bike · run",
-      "tier": "Iconic",
-      "link": "https://www.ironman.com/races/im703-florida",
-      "lat": 28.11418,
-      "lon": -81.61785,
-      "distances": [
-        "1.9 km swim",
-        "90 km bike",
-        "21.1 km run"
-      ],
-      "types": [
-        "IRONMAN 70.3"
-      ],
-      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
-      "ticketCost": "See official IRONMAN registration pricing",
-      "transferPolicy": "Verify",
-      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
-      "sourceUrl": "https://www.ironman.com/races/im703-florida",
-      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2026-10/im703florida_gallery%20home_image5.jpeg?h=f2b95525&itok=A6CATVdR"
-    },
     {
       "slug": "ironman-70-3-pucon",
       "city": "Pucon",
@@ -280,8 +190,8 @@
       "region": "Oceania",
       "name": "IRONMAN 70.3 New Zealand",
       "date": "2027-03-06",
-      "registration": "Registration Now Open",
-      "status": "Open",
+      "registration": "General Registration Sold Out",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-new-zealand",
@@ -760,8 +670,8 @@
       "region": "Americas",
       "name": "IRONMAN 70.3 Puerto Varas",
       "date": "2027-04-04",
-      "registration": "Registration Closed",
-      "status": "Closed",
+      "registration": "Registration Now Open",
+      "status": "Open",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-puerto-varas",
@@ -1150,8 +1060,8 @@
       "region": "Americas",
       "name": "IRONMAN 70.3 Gulf Coast",
       "date": "2027-05-08",
-      "registration": "Registration Now Open",
-      "status": "Open",
+      "registration": "General Registration Sold Out",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-gulf-coast",
@@ -1360,7 +1270,7 @@
       "region": "Europe",
       "name": "IRONMAN 70.3 Kraichgau",
       "date": "2027-05-23",
-      "registration": "General Registration Sold Out",
+      "registration": "Registration Sold Out",
       "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
@@ -2440,8 +2350,8 @@
       "region": "Americas",
       "name": "IRONMAN 70.3 Musselman",
       "date": "2027-07-11",
-      "registration": "Flex90 Eligible",
-      "status": "Verify",
+      "registration": "General Registration Sold Out",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-musselman",
@@ -4023,6 +3933,36 @@
       "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-09/Event%20Card%20IM%20Chattanooga.jpg?h=f52e7eb6&itok=Fbm03kpE"
     },
     {
+      "slug": "ironman-70-3-oklahoma",
+      "city": "Tulsa",
+      "country": "United States",
+      "code": "US",
+      "region": "Americas",
+      "name": "IRONMAN 70.3 Oklahoma",
+      "date": "2027-10-03",
+      "registration": "Registration Opening Soon",
+      "status": "Verify",
+      "terrain": "Swim · bike · run",
+      "tier": "Iconic",
+      "link": "https://www.ironman.com/races/im703-oklahoma",
+      "lat": 36.15398,
+      "lon": -95.99278,
+      "distances": [
+        "1.9 km swim",
+        "90 km bike",
+        "21.1 km run"
+      ],
+      "types": [
+        "IRONMAN 70.3"
+      ],
+      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
+      "ticketCost": "See official IRONMAN registration pricing",
+      "transferPolicy": "Verify",
+      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
+      "sourceUrl": "https://www.ironman.com/races/im703-oklahoma",
+      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2026-12/70.3%20Oklahoma%2027%20Registration%20Slider%2001.JPG?h=de988bd3&itok=kpbpPYG4"
+    },
+    {
       "slug": "ironman-calella-barcelona",
       "city": "Calella",
       "country": "Spain",
@@ -4441,6 +4381,36 @@
       "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
       "sourceUrl": "https://www.ironman.com/races/im703-greece",
       "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2025-03/1.jpg?h=d1cb525d&itok=cnA9tM9q"
+    },
+    {
+      "slug": "ironman-70-3-kenting",
+      "city": "Kenting",
+      "country": "Chinese Taipei",
+      "code": "TW",
+      "region": "Asia",
+      "name": "IRONMAN 70.3 Kenting",
+      "date": "2027-10-31",
+      "registration": "Registration Now Open",
+      "status": "Open",
+      "terrain": "Swim · bike · run",
+      "tier": "Iconic",
+      "link": "https://www.ironman.com/races/im703-kenting",
+      "lat": 21.9857,
+      "lon": 120.8132,
+      "distances": [
+        "1.9 km swim",
+        "90 km bike",
+        "21.1 km run"
+      ],
+      "types": [
+        "IRONMAN 70.3"
+      ],
+      "route": "Official 70.3 triathlon course. Swim, bike and run course maps and elevation details are published by the organizer for each edition.",
+      "ticketCost": "See official IRONMAN registration pricing",
+      "transferPolicy": "Verify",
+      "transferProcess": "IRONMAN entry transfer, deferral and withdrawal rules vary by event and region. Use the event’s official registration and athlete-information pages before purchasing or attempting to reassign an entry.",
+      "sourceUrl": "https://www.ironman.com/races/im703-kenting",
+      "imageUrl": "https://www.ironman.com/sites/default/files/styles/coh_medium_landscape/public/2024-10/IM70.3%20Kenting_eventcard_bike.jpg?h=c6980913&itok=uZ0uG_lX"
     },
     {
       "slug": "ironman-70-3-malaga",

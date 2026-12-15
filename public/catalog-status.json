@@ -1,10 +1,16 @@
 {
-  "checkedAt": "2026-12-14T01:45:15.726Z",
+  "checkedAt": "2026-12-15T07:33:30.554Z",
   "sourceCount": 83,
-  "reachableCount": 74,
+  "reachableCount": 69,
   "unavailable": [
     {
       "url": "https://www.nyrr.org/tcsnycmarathon",
+      "status": 0,
+      "reachable": false,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.maratonadoporto.com/en/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"
@@ -40,7 +46,7 @@
       "error": "fetch failed"
     },
     {
-      "url": "https://haspa-marathon-hamburg.de/en/race-info-marathon/",
+      "url": "https://www.nairobimarathon.com/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"
@@ -52,7 +58,31 @@
       "error": "fetch failed"
     },
     {
+      "url": "https://singaporeinternationalmarathon.com/events/byd-marathon/",
+      "status": 0,
+      "reachable": false,
+      "error": "fetch failed"
+    },
+    {
       "url": "https://www.shmarathon.com/",
+      "status": 0,
+      "reachable": false,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.badwater.com/event/badwater-135/",
+      "status": 0,
+      "reachable": false,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://transgrancanaria.net/en/",
+      "status": 0,
+      "reachable": false,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.zegama-aizkorri.com/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"
