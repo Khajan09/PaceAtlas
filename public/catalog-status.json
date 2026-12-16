@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T04:44:59.204Z",
+  "checkedAt": "2026-12-16T19:53:54.500Z",
   "sourceCount": 83,
   "reachableCount": 74,
   "unavailable": [
@@ -40,13 +40,13 @@
       "error": "fetch failed"
     },
     {
-      "url": "https://maraton.cdmx.gob.mx/",
+      "url": "https://www.nairobimarathon.com/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"
     },
     {
-      "url": "https://singaporeinternationalmarathon.com/events/byd-marathon/",
+      "url": "https://maraton.cdmx.gob.mx/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"

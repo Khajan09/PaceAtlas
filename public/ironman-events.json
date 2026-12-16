@@ -1,6 +1,6 @@
 {
   "source": "https://www.ironman.com/races",
-  "checkedAt": "2026-12-16T04:44:07.580Z",
+  "checkedAt": "2026-12-16T19:53:11.658Z",
   "events": [
     {
       "slug": "ironman-70-3-pucon",
@@ -2500,8 +2500,8 @@
       "region": "Americas",
       "name": "IRONMAN 70.3 Goiânia",
       "date": "2027-07-18",
-      "registration": "Registration Opening Soon",
-      "status": "Verify",
+      "registration": "Registration Now Open",
+      "status": "Open",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-goiania",
