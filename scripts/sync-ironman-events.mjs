@@ -75,7 +75,8 @@ for(const {cards} of pages){
   const city=parts[0]||name.replace(/^IRONMAN(?: 70\.3)?\s*/i,'');
   const country=parts.at(-1)||'See official site';
   const dateLabel=decode(card.match(/<span class="coh-inline-element date">([\s\S]*?)<\/span>/i)?.[1]||'Date TBA');
-  const registration=decode(card.match(/tag tag--white">([\s\S]*?)<\/span>/i)?.[1]||'Verify registration');
+  const registrationTags=[...card.matchAll(/tag tag--white">([\s\S]*?)<\/span>/gi)].map(match=>decode(match[1]));
+  const registration=registrationTags.find(value=>/registration now open|registration opening soon|registration closed|sold out|waitlist|race weekend/i.test(value))||registrationTags[0]||'Verify registration';
   const href=card.match(/<a href="([^"]+)"[^>]*>\s*See Race Details/i)?.[1];
   if(!href)continue;
   const id=card.match(/data-race-id="(\d+)"/)?.[1];
