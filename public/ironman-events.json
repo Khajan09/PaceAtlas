@@ -1,6 +1,6 @@
 {
   "source": "https://www.ironman.com/races",
-  "checkedAt": "2026-12-19T15:27:18.398Z",
+  "checkedAt": "2026-12-20T12:25:29.467Z",
   "events": [
     {
       "slug": "ironman-70-3-pucon",
@@ -4000,8 +4000,8 @@
       "region": "Americas",
       "name": "IRONMAN 70.3 Oklahoma",
       "date": "2027-10-03",
-      "registration": "Flex90 Eligible",
-      "status": "Verify",
+      "registration": "Registration Now Open",
+      "status": "Open",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-oklahoma",
