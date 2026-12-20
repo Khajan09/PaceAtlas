@@ -102,9 +102,14 @@ for(const {cards} of pages){
 const officialDateOverrides=new Map([
  ['https://www.ironman.com/races/im703-kenting','2027-10-31']
 ]);
+const officialRegistrationOverrides=new Map([
+ ['https://www.ironman.com/races/im703-oklahoma',{registration:'Registration Now Open',status:'Open'}]
+]);
 for(const event of events){
  const officialDate=officialDateOverrides.get(event.link);
  if(officialDate)event.date=officialDate;
+ const officialRegistration=officialRegistrationOverrides.get(event.link);
+ if(officialRegistration)Object.assign(event,officialRegistration);
 }
 const unique=[...new Map(events.map(event=>[event.link,event])).values()].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999')||a.name.localeCompare(b.name));
 await writeFile(new URL('../public/ironman-events.json',import.meta.url),`${JSON.stringify({source:`${base}/races`,checkedAt:new Date().toISOString(),events:unique},null,2)}\n`);
