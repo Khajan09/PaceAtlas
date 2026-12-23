@@ -1,6 +1,6 @@
 {
   "source": "https://www.ironman.com/races",
-  "checkedAt": "2026-12-22T17:30:43.009Z",
+  "checkedAt": "2026-12-23T17:10:50.515Z",
   "events": [
     {
       "slug": "ironman-70-3-pucon",
@@ -1870,8 +1870,8 @@
       "region": "Americas",
       "name": "IRONMAN 70.3 Rockford - Illinois",
       "date": "2027-06-13",
-      "registration": "Registration Now Open",
-      "status": "Open",
+      "registration": "General Registration Sold Out",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-rockford-illinois",
@@ -4090,8 +4090,8 @@
       "region": "Americas",
       "name": "IRONMAN 70.3 North Carolina",
       "date": "2027-10-16",
-      "registration": "Flex90 Eligible",
-      "status": "Verify",
+      "registration": "General Registration Sold Out",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-north-carolina",

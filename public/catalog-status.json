@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-22T17:31:22.603Z",
+  "checkedAt": "2026-12-23T17:11:43.874Z",
   "sourceCount": 83,
-  "reachableCount": 73,
+  "reachableCount": 72,
   "unavailable": [
     {
       "url": "https://www.nyrr.org/tcsnycmarathon",
@@ -53,6 +53,12 @@
     },
     {
       "url": "https://www.shmarathon.com/",
+      "status": 0,
+      "reachable": false,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.badwater.com/event/badwater-135/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"
