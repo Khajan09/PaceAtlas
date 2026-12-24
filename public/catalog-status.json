@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-23T17:11:43.874Z",
+  "checkedAt": "2026-12-24T17:11:59.660Z",
   "sourceCount": 83,
-  "reachableCount": 72,
+  "reachableCount": 74,
   "unavailable": [
     {
       "url": "https://www.nyrr.org/tcsnycmarathon",
@@ -40,12 +40,6 @@
       "error": "fetch failed"
     },
     {
-      "url": "https://www.nairobimarathon.com/",
-      "status": 0,
-      "reachable": false,
-      "error": "fetch failed"
-    },
-    {
       "url": "https://maraton.cdmx.gob.mx/",
       "status": 0,
       "reachable": false,
@@ -53,12 +47,6 @@
     },
     {
       "url": "https://www.shmarathon.com/",
-      "status": 0,
-      "reachable": false,
-      "error": "fetch failed"
-    },
-    {
-      "url": "https://www.badwater.com/event/badwater-135/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"
