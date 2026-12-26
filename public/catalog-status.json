@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-25T17:22:07.358Z",
+  "checkedAt": "2026-12-26T16:13:54.338Z",
   "sourceCount": 83,
-  "reachableCount": 74,
+  "reachableCount": 73,
   "unavailable": [
     {
       "url": "https://www.nyrr.org/tcsnycmarathon",
@@ -35,6 +35,12 @@
     },
     {
       "url": "https://www.42kpoa.com.br/",
+      "status": 0,
+      "reachable": false,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.nairobimarathon.com/",
       "status": 0,
       "reachable": false,
       "error": "fetch failed"
