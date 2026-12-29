@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-28T20:45:52.251Z",
+  "checkedAt": "2026-12-29T17:51:51.655Z",
   "sourceCount": 83,
-  "reachableCount": 70,
+  "reachableCount": 74,
   "unavailable": [
     {
       "url": "https://www.nyrr.org/tcsnycmarathon",
@@ -52,33 +52,9 @@
       "error": "fetch failed"
     },
     {
-      "url": "https://www.badwater.com/event/badwater-135/",
-      "status": 0,
-      "reachable": false,
-      "error": "fetch failed"
-    },
-    {
       "url": "https://www.grandraid-reunion.com/",
       "status": 503,
       "reachable": false
-    },
-    {
-      "url": "https://transgrancanaria.net/en/",
-      "status": 0,
-      "reachable": false,
-      "error": "fetch failed"
-    },
-    {
-      "url": "https://www.zegama-aizkorri.com/",
-      "status": 0,
-      "reachable": false,
-      "error": "fetch failed"
-    },
-    {
-      "url": "https://www.jungfrau-marathon.ch/en/",
-      "status": 0,
-      "reachable": false,
-      "error": "fetch failed"
     }
   ]
 }
