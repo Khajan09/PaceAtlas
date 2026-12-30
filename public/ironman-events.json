@@ -1,6 +1,6 @@
 {
   "source": "https://www.ironman.com/races",
-  "checkedAt": "2026-12-29T17:51:11.869Z",
+  "checkedAt": "2026-12-30T21:14:12.740Z",
   "events": [
     {
       "slug": "ironman-70-3-pucon",
@@ -1780,8 +1780,8 @@
       "region": "Americas",
       "name": "IRONMAN 70.3 Eagleman",
       "date": "2027-06-13",
-      "registration": "Registration Now Open",
-      "status": "Open",
+      "registration": "General Registration Sold Out",
+      "status": "Closed",
       "terrain": "Swim · bike · run",
       "tier": "Iconic",
       "link": "https://www.ironman.com/races/im703-eagleman",
